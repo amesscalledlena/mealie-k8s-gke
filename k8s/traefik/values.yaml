@@ -1,0 +1,15 @@
+deployment:
+  replicas: 2            # two copies, so one node can go down
+service:
+  spec:
+    type: LoadBalancer   # GKE gives Traefik a public IP
+ingressClass:
+  enabled: true
+  isDefaultClass: true   # Ingresses use Traefik by default
+providers:
+  kubernetesIngress:
+    publishedService:
+      enabled: true      # shows the public IP in Ingress status
+ingressRoute:
+  dashboard:
+    enabled: false       # we make our own dashboard route later, with a hostname and password
