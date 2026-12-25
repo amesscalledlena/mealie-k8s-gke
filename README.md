@@ -5,3 +5,4 @@
 - [x] Phase 3: Traefik (Helm, 2 replicas, LoadBalancer), see `k8s/traefik/values.yaml`
 - [x] Phase 3: Traefik (Helm, 2 replicas, LoadBalancer with reserved static IP), see `k8s/traefik/values.yaml`
 - [x] Phase 4: DNS for lenaops.dev, see `docs/dns.md`
+- [x] Phase 5: cert-manager + Let's Encrypt ClusterIssuer (HTTP-01 via Traefik), see `k8s/cert-manager/`
