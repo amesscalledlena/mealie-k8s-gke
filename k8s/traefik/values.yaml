@@ -3,6 +3,7 @@ deployment:
 service:
   spec:
     type: LoadBalancer   # GKE gives Traefik a public IP
+    loadBalancerIP: 34.179.167.207   # reserved static IP
 ingressClass:
   enabled: true
   isDefaultClass: true   # Ingresses use Traefik by default
